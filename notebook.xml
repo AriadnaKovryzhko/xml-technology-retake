@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notebook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="notebook.xsd">
+
+  <offices>
+    <office code="OFF1">Главный офис</office>
+    <office code="OFF2">Филиал на Ленина</office>
+  </offices>
+
+  <person id="P001" office="OFF1">
+    <name>
+      <first>Иван</first>
+      <surname>Петров</surname>
+    </name>
+    <address>
+      <city>Москва</city>
+      <index>101000</index>
+      <street>ул. Тверская</street>
+    </address>
+    <phones>
+      <phone type="work">123-45-67</phone>
+      <phone type="home">987-65-43</phone>
+    </phones>
+  </person>
+
+  <person id="P002" office="OFF2">
+    <name>
+      <first>Мария</first>
+      <surname>Сидорова</surname>
+    </name>
+    <address>
+      <street>пр. Мира</street>
+      <index>630000</index>
+      <city>Новосибирск</city>
+    </address>
+    <phones>
+      <phone>555-11-22</phone>
+    </phones>
+  </person>
+</notebook>
